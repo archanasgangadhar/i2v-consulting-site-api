@@ -1,0 +1,14 @@
+# Never deploy secrets
+.env
+
+# Node / build artifacts
+node_modules/
+
+# VS Code / IDE
+.vscode/
+.vs/
+*.code-workspace
+
+# Temp / misc
+*.zip
+delete/
